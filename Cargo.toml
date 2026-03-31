@@ -1,0 +1,20 @@
+[package]
+name = "xdge"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+authors = ["oqxo <oqxo.github@gmail.com>"]
+description = "A complete, zero-dependency implementation of the XDG Base Directory Specification (v0.8) for Linux and Unix systems."
+documentation = "https://docs.rs/xdge"
+homepage = "https://github.com/oqxo/xdge"
+repository = "https://github.com/oqxo/xdge"
+license = "MIT"
+keywords = ["xdg", "basedir", "filesystem", "linux", "freedesktop"]
+categories = ["filesystem", "os::unix-apis", "config"]
+readme = "README.md"
+exclude = [".github/", "*.sh"]
+
+[dependencies]
+
+[dev-dependencies]
+tempfile = "3"
